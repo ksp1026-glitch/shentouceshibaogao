@@ -16,7 +16,7 @@ Web 漏洞是我这个阶段的重点方向——入门最快、靶场最多、�
 | **XSS (存储型)** | DVWA | [DVWA Low](xss-stored-dvwa.md) | ✅ |
 | JavaScript Attacks | DVWA | [DVWA Low](javascript-attacks-dvwa.md) | ✅ |
 | XSS (反射型) | DVWA / Pikachu | — | ⬜ |
-| 文件上传 | upload-labs | — | ⬜ |
+| **文件上传** | DVWA | [DVWA 四难度全解](upload-dvwa.md) | ✅ |
 | 文件包含 | DVWA / Pikachu | — | ⬜ |
 | 命令注入 | DVWA | — | ⬜ |
 | 目录遍历 | DVWA | — | ⬜ |

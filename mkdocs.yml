@@ -52,6 +52,8 @@ nav:
           - 存储型 (DVWA): web/xss-stored-dvwa.md
       - JavaScript Attacks:
           - 客户端校验 (DVWA): web/javascript-attacks-dvwa.md
+      - 文件上传:
+          - 四难度全解 (DVWA): web/upload-dvwa.md
   - CTF Writeup:
       - ctf/index.md
   - 渗透测试报告:
