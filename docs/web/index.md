@@ -16,6 +16,8 @@ Web 漏洞是我这个阶段的重点方向——入门最快、靶场最多、�
 | **XSS (存储型)** | DVWA | [DVWA Low](xss-stored-dvwa.md) | ✅ |
 | JavaScript Attacks | DVWA | [DVWA Low](javascript-attacks-dvwa.md) | ✅ |
 | XSS (反射型) | DVWA / Pikachu | — | ⬜ |
+| **Shiro-550 反序列化** | 自建靶场 (shiro-core 1.2.4) | [rememberMe RCE](shiro-550.md) | ✅ |
+| **Shiro-721 填充预言** | 原理与利用 | [Padding Oracle RCE](shiro-721.md) | ✅ |
 | **文件上传** | DVWA | [DVWA 四难度全解](upload-dvwa.md) | ✅ |
 | 文件包含 | DVWA / Pikachu | — | ⬜ |
 | 命令注入 | DVWA | — | ⬜ |

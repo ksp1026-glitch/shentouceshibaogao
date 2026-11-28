@@ -54,6 +54,9 @@ nav:
           - 客户端校验 (DVWA): web/javascript-attacks-dvwa.md
       - 文件上传:
           - 四难度全解 (DVWA): web/upload-dvwa.md
+      - Shiro 反序列化:
+          - Shiro-550 rememberMe RCE: web/shiro-550.md
+          - Shiro-721 填充预言: web/shiro-721.md
   - CTF Writeup:
       - ctf/index.md
   - 渗透测试报告:
