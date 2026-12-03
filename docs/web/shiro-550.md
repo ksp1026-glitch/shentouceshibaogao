@@ -183,6 +183,17 @@ Class.forName("[B", false, cl);          // ✓ 成功
 
 ---
 
+## 五·补、常见追问（2026-12-03 补）
+
+**Q：`rememberMe=deleteMe` 是什么意思？**
+不是提示语，是 Shiro **故意把 Cookie 值设成 `deleteMe` 并加过期时间**，让浏览器删掉无效的 rememberMe——任何解不开的值（乱写、密钥不对、序列化损坏）都会触发，行为高度固定，所以成了指纹。
+
+**Q：deleteMe 怎么反过来用于攻击？**
+key 爆破的判定依据：用字典里的 key 加密一个合法序列化对象挨个发，**哪个 key 发过去不再回 deleteMe**，哪个就是正确密钥。错的 key 只会换来 deleteMe，无害。
+
+**Q：恶意序列化对象到底是什么？**
+一组互相引用的"陷阱对象"组成的字节流（利用链 Gadget），详见 [反序列化利用链入门](java-gadget.md)。
+
 ## 参考
 
 - Apache SHIRO-550 / CVE-2016-4437

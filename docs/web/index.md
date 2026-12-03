@@ -11,6 +11,7 @@ Web 漏洞是我这个阶段的重点方向——入门最快、靶场最多、�
 | 漏洞类型 | 靶场 | Writeup | 状态 |
 |---|---|---|---|
 | SQL 注入 | DVWA / Pikachu | [DVWA Low](sql-injection-dvwa.md) | ✅ |
+| **SQL 注入原理深挖** | 面经实战篇 | [预编译/WAF绕过/RCE](sql-injection-internals.md) | ✅ |
 | CSRF | DVWA | [DVWA Low](csrf-dvwa.md) | ✅ |
 | XSS (DOM 型) | DVWA | [DVWA Low](xss-dom-dvwa.md) | ✅ |
 | **XSS (存储型)** | DVWA | [DVWA Low](xss-stored-dvwa.md) | ✅ |
@@ -18,6 +19,8 @@ Web 漏洞是我这个阶段的重点方向——入门最快、靶场最多、�
 | XSS (反射型) | DVWA / Pikachu | — | ⬜ |
 | **Shiro-550 反序列化** | 自建靶场 (shiro-core 1.2.4) | [rememberMe RCE](shiro-550.md) | ✅ |
 | **Shiro-721 填充预言** | 原理与利用 | [Padding Oracle RCE](shiro-721.md) | ✅ |
+| **反序列化利用链原理** | 玩具示例 + CC6 解剖 | [Gadget 对象图陷阱](java-gadget.md) | ✅ |
+| **Redis 未授权访问** | 自建靶场 (Redis 5.0) | [漏洞清单与靶场实战](redis-unauthorized.md) | ✅ |
 | **文件上传** | DVWA | [DVWA 四难度全解](upload-dvwa.md) | ✅ |
 | 文件包含 | DVWA / Pikachu | — | ⬜ |
 | 命令注入 | DVWA | — | ⬜ |

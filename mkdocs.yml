@@ -45,6 +45,7 @@ nav:
       - web/index.md
       - SQL 注入:
           - DVWA 入门: web/sql-injection-dvwa.md
+          - 原理深挖（预编译/WAF绕过/RCE）: web/sql-injection-internals.md
       - CSRF:
           - DVWA 入门: web/csrf-dvwa.md
       - XSS:
@@ -57,6 +58,9 @@ nav:
       - Shiro 反序列化:
           - Shiro-550 rememberMe RCE: web/shiro-550.md
           - Shiro-721 填充预言: web/shiro-721.md
+          - 利用链 Gadget 入门: web/java-gadget.md
+  - 服务与组件安全:
+      - Redis 未授权访问: web/redis-unauthorized.md
   - CTF Writeup:
       - ctf/index.md
   - 渗透测试报告:
