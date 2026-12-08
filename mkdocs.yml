@@ -59,6 +59,9 @@ nav:
           - Shiro-550 rememberMe RCE: web/shiro-550.md
           - Shiro-721 填充预言: web/shiro-721.md
           - 利用链 Gadget 入门: web/java-gadget.md
+      - 认证与会话安全:
+          - 登录框测试与认证绕过: web/login-testing-scenario.md
+          - JWT 攻防全解: web/jwt-security.md
   - 服务与组件安全:
       - Redis 未授权访问: web/redis-unauthorized.md
   - CTF Writeup:
