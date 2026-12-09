@@ -71,6 +71,7 @@ nav:
   - 工具与环境:
       - tools/index.md
       - Burp Suite 配置: tools/burp-setup.md
+      - 配套脚本库: tools/scripts.md
   - 学习计划: plan.md
 
 markdown_extensions:
